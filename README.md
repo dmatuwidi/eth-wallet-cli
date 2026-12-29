@@ -1,5 +1,3 @@
-`uv run eth-wallet` OR `eth-wallet`
-
 # Sepolia ETH wallet
 For testnet use only.
 
