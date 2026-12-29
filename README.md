@@ -7,6 +7,8 @@ For testnet use only.
 * An internet connection.
 
 ## Setup
+It is recommended to create a virtual environment.
+
 ```
 uv sync
 cp .env.example .env
@@ -14,9 +16,9 @@ cp .env.example .env
 
 ## Usage
 ```
-uv run eth-wallet create
-uv run eth-wallet balance
-uv run eth-wallet send --to ADDRESS --amount 0.001
+eth-wallet create
+eth-wallet balance
+eth-wallet send --to ADDRESS --amount 0.001
 ```
 
 Fund the new address from a Sepolia faucet before sending.
