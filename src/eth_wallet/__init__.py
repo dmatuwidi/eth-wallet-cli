@@ -1,2 +1,3 @@
-def main() -> None:
-    print("Hello from eth-wallet!")
+from eth_wallet.cli import main
+
+__all__ = ["main"]
